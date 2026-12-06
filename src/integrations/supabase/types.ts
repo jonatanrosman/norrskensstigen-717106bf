@@ -25,6 +25,7 @@ export type Database = {
           name: string
           phone: string
         }
+        ComputedFields: never
         Insert: {
           check_in_date?: string | null
           created_at?: string
@@ -58,6 +59,7 @@ export type Database = {
           updated_at: string
           week: number
         }
+        ComputedFields: never
         Insert: {
           dates: string
           id?: string
